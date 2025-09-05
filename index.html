@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaintroNik - The Maintenance Concepts | Professional Services Across India</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Advanced Custom Cursor -->
+    <div class="advanced-cursor">
+        <div class="cursor-main"></div>
+        <div class="cursor-trail"></div>
+        <div class="cursor-particles"></div>
+        <div class="cursor-icon"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <h1>MaintroNik</h1>
+                    <span class="tagline">The maintenance concepts</span>
+                </div>
+                
+                <!-- Enhanced Service Toggle -->
+                <div class="service-toggle">
+                    <span class="toggle-label active" data-service="maintenance">🔧 Maintenance</span>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="serviceToggle" class="toggle-input">
+                        <label for="serviceToggle" class="toggle-slider">
+                            <span class="toggle-indicator"></span>
+                        </label>
+                    </div>
+                    <span class="toggle-label" data-service="digital">💻 Digital</span>
+                </div>
+
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li><a href="#hero" class="nav__link">Home</a></li>
+                        <li><a href="#services" class="nav__link">Services</a></li>
+                        <li><a href="#booking" class="nav__link">Book Now</a></li>
+                        <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+                        <li><a href="#about" class="nav__link">About</a></li>
+                        <li><a href="#careers" class="nav__link">Careers</a></li>
+                        <li><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header__contact">
+                    <a href="tel:9036341109" class="contact-link">📞 9036341109</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero__background">
+            <div class="hero__particles"></div>
+        </div>
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <div class="hero__badge">
+                        <span>🏆 150+ Projects Completed</span>
+                    </div>
+                    <h1 class="hero__title">
+                        <span class="animate-text">Professional</span>
+                        <span class="animate-text service-type highlight">Maintenance</span>
+                        <span class="animate-text">Services Across India</span>
+                    </h1>
+                    <p class="hero__description">
+                        <span class="service-description maintenance-desc">Leading provider of electrical, plumbing, and civil works with certified professionals, 24/7 emergency support, and guaranteed quality for residential, commercial, and industrial properties nationwide</span>
+                        <span class="service-description digital-desc hidden">Expert website development and strategic social media management services to accelerate your digital growth with modern technologies, SEO optimization, and proven marketing strategies</span>
+                    </p>
+                    <div class="hero__stats">
+                        <div class="stat-item">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Support</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5</span>
+                            <span class="stat-label">Year Warranty</span>
+                        </div>
+                    </div>
+                    <div class="hero__buttons">
+                        <button class="btn btn--primary btn--xl hero-cta">
+                            <span>Get Free Quote</span>
+                            <div class="btn-icon">→</div>
+                        </button>
+                        <button class="btn btn--outline btn--xl">
+                            <span>Explore Services</span>
+                            <div class="btn-icon">↓</div>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="floating-elements">
+                        <div class="float-element maintenance-icon electric">⚡</div>
+                        <div class="float-element maintenance-icon plumbing">🔧</div>
+                        <div class="float-element maintenance-icon construction">🏗️</div>
+                        <div class="float-element digital-icon web hidden">💻</div>
+                        <div class="float-element digital-icon social hidden">📱</div>
+                        <div class="float-element digital-icon marketing hidden">📈</div>
+                    </div>
+                    <div class="hero__image-placeholder">
+                        <div class="service-showcase maintenance-showcase">
+                            <div class="showcase-item">🔌 Electrical</div>
+                            <div class="showcase-item">🚿 Plumbing</div>
+                            <div class="showcase-item">🏠 Construction</div>
+                        </div>
+                        <div class="service-showcase digital-showcase hidden">
+                            <div class="showcase-item">🌐 Websites</div>
+                            <div class="showcase-item">📱 Social Media</div>
+                            <div class="showcase-item">🎯 Marketing</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">🎯 Our Expertise</div>
+                <h2 class="section-title mega-title">
+                    Premium <span class="service-type highlight-text">Maintenance</span> Services
+                </h2>
+                <p class="section-description">Comprehensive solutions delivered by certified professionals with guaranteed quality and nationwide coverage</p>
+            </div>
+            
+            <!-- Maintenance Services -->
+            <div class="services__grid maintenance-services active">
+                <div class="service-card premium-card" data-service="electrical">
+                    <div class="service-card__badge">⭐ Most Popular</div>
+                    <div class="service-card__header">
+                        <div class="service-card__icon mega-icon">⚡</div>
+                        <div class="service-card__category">ELECTRICAL</div>
+                    </div>
+                    <h3 class="service-card__title">Professional Electrical Services</h3>
+                    <p class="service-card__description">Comprehensive electrical solutions with certified professionals ensuring safety and efficiency across residential, commercial, and industrial sectors nationwide</p>
+                    
+                    <div class="service-details">
+                        <div class="service-process">
+                            <h4>Our Process:</h4>
+                            <ol class="process-steps">
+                                <li>Site Assessment & Safety Inspection</li>
+                                <li>Custom Planning & Design</li>
+                                <li>Quality Installation with Premium Materials</li>
+                                <li>Testing & Commissioning</li>
+                                <li>2-Year Warranty & Maintenance Support</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="service-features">
+                            <h4>Key Features:</h4>
+                            <ul class="feature-grid">
+                                <li>🔌 New Installation & Upgrades</li>
+                                <li>🔧 Repair & Emergency Support</li>
+                                <li>🛡️ Safety Inspections & Compliance</li>
+                                <li>⚡ Panel Upgrades & Modernization</li>
+                                <li>📊 Energy Audits & Optimization</li>
+                                <li>🌙 24/7 Emergency Response</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-pricing">
+                            <div class="price-badge">Starting from ₹500</div>
+                            <div class="guarantee">✅ 2 Year Service Guarantee</div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn--primary btn--service service-card__btn">
+                        Book Electrical Service
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+
+                <div class="service-card premium-card" data-service="plumbing">
+                    <div class="service-card__header">
+                        <div class="service-card__icon mega-icon">🔧</div>
+                        <div class="service-card__category">PLUMBING</div>
+                    </div>
+                    <h3 class="service-card__title">Expert Plumbing Solutions</h3>
+                    <p class="service-card__description">Professional plumbing services using modern techniques and quality materials for lasting solutions across all property types</p>
+                    
+                    <div class="service-details">
+                        <div class="service-process">
+                            <h4>Our Process:</h4>
+                            <ol class="process-steps">
+                                <li>Problem Diagnosis & Assessment</li>
+                                <li>Solution Planning & Material Selection</li>
+                                <li>Professional Installation & Repair</li>
+                                <li>Quality Testing & Pressure Checks</li>
+                                <li>1-Year Warranty & Ongoing Support</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="service-features">
+                            <h4>Specialized Services:</h4>
+                            <ul class="feature-grid">
+                                <li>🚰 Pipe Installation & Replacement</li>
+                                <li>🔍 Leak Detection & Repair</li>
+                                <li>🚽 Drain Cleaning & Maintenance</li>
+                                <li>🛁 Fixture Installation & Upgrades</li>
+                                <li>💧 Water Pressure Solutions</li>
+                                <li>🏠 Bathroom Renovation Projects</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-pricing">
+                            <div class="price-badge">Starting from ₹300</div>
+                            <div class="guarantee">✅ 1 Year Service Guarantee</div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn--primary btn--service service-card__btn">
+                        Book Plumbing Service
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+
+                <div class="service-card premium-card" data-service="civil">
+                    <div class="service-card__badge">🏆 Premium</div>
+                    <div class="service-card__header">
+                        <div class="service-card__icon mega-icon">🏗️</div>
+                        <div class="service-card__category">CONSTRUCTION</div>
+                    </div>
+                    <h3 class="service-card__title">Complete Construction Solutions</h3>
+                    <p class="service-card__description">End-to-end construction services from planning to execution with focus on quality, timely delivery, and structural excellence</p>
+                    
+                    <div class="service-details">
+                        <div class="service-process">
+                            <h4>Project Lifecycle:</h4>
+                            <ol class="process-steps">
+                                <li>Design Consultation & Site Analysis</li>
+                                <li>Planning, Permits & Approvals</li>
+                                <li>Construction Execution & Supervision</li>
+                                <li>Quality Assurance & Inspections</li>
+                                <li>Final Handover & 5-Year Structural Warranty</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="service-features">
+                            <h4>Construction Services:</h4>
+                            <ul class="feature-grid">
+                                <li>🏠 New Construction Projects</li>
+                                <li>🔄 Renovation & Remodeling</li>
+                                <li>🔧 Structural Repairs & Upgrades</li>
+                                <li>🎨 Interior Design & Execution</li>
+                                <li>📋 Project Management & Supervision</li>
+                                <li>✅ Quality Control & Compliance</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-pricing">
+                            <div class="price-badge">Starting from ₹50,000</div>
+                            <div class="guarantee">✅ 5 Year Structural Guarantee</div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn--primary btn--service service-card__btn">
+                        Get Construction Quote
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Digital Services -->
+            <div class="services__grid digital-services hidden">
+                <div class="service-card premium-card" data-service="web">
+                    <div class="service-card__badge">🚀 Growth Focused</div>
+                    <div class="service-card__header">
+                        <div class="service-card__icon mega-icon">💻</div>
+                        <div class="service-card__category">WEB DEVELOPMENT</div>
+                    </div>
+                    <h3 class="service-card__title">Modern Website Development</h3>
+                    <p class="service-card__description">High-performance, responsive websites designed to drive business growth with latest technologies, SEO optimization, and conversion-focused design</p>
+                    
+                    <div class="service-details">
+                        <div class="service-process">
+                            <h4>Development Process:</h4>
+                            <ol class="process-steps">
+                                <li>Requirement Analysis & Strategy</li>
+                                <li>UI/UX Design & Prototyping</li>
+                                <li>Development & Coding</li>
+                                <li>Testing, Optimization & Launch</li>
+                                <li>6-Month Support & Maintenance</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="service-features">
+                            <h4>Technical Features:</h4>
+                            <ul class="feature-grid">
+                                <li>🎨 Custom Design & Branding</li>
+                                <li>📱 Mobile Responsive & Fast Loading</li>
+                                <li>🔍 SEO Optimization & Analytics</li>
+                                <li>🛒 E-commerce Integration</li>
+                                <li>⚡ Performance Optimization</li>
+                                <li>🔒 Security & SSL Certificates</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-pricing">
+                            <div class="price-badge">Starting from ₹15,000</div>
+                            <div class="guarantee">✅ 6 Month Support Included</div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn--primary btn--service service-card__btn">
+                        Get Website Quote
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+
+                <div class="service-card premium-card" data-service="social">
+                    <div class="service-card__badge">📈 ROI Guaranteed</div>
+                    <div class="service-card__header">
+                        <div class="service-card__icon mega-icon">📱</div>
+                        <div class="service-card__category">SOCIAL MEDIA</div>
+                    </div>
+                    <h3 class="service-card__title">Strategic Social Media Management</h3>
+                    <p class="service-card__description">Comprehensive social media strategies to build brand presence, engage target audiences, and drive measurable business results across all platforms</p>
+                    
+                    <div class="service-details">
+                        <div class="service-process">
+                            <h4>Strategy Implementation:</h4>
+                            <ol class="process-steps">
+                                <li>Brand Analysis & Strategy Development</li>
+                                <li>Content Creation & Scheduling</li>
+                                <li>Community Management & Engagement</li>
+                                <li>Performance Monitoring & Analytics</li>
+                                <li>Monthly Optimization & Reporting</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="service-features">
+                            <h4>Marketing Services:</h4>
+                            <ul class="feature-grid">
+                                <li>📝 Content Strategy & Creation</li>
+                                <li>📅 Daily Posting & Scheduling</li>
+                                <li>👥 Community Management</li>
+                                <li>🎯 Targeted Ad Campaigns</li>
+                                <li>📊 Analytics & Reporting</li>
+                                <li>🎨 Brand Development & Design</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="service-pricing">
+                            <div class="price-badge">Starting from ₹8,000/month</div>
+                            <div class="guarantee">✅ ROI Improvement Guaranteed</div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn--primary btn--service service-card__btn">
+                        Start Marketing Campaign
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <div class="booking__content">
+                <div class="booking__info">
+                    <div class="section-badge">📞 Quick Booking</div>
+                    <h2 class="booking__title">Schedule Your Service Today</h2>
+                    <p class="booking__description">Book your appointment with our expert team and get professional service at your doorstep</p>
+                    
+                    <div class="booking__features">
+                        <div class="feature-item enhanced">
+                            <div class="feature-icon">🚀</div>
+                            <div class="feature-content">
+                                <h4>Quick Response</h4>
+                                <p>Within 2 hours for emergency calls</p>
+                            </div>
+                        </div>
+                        <div class="feature-item enhanced">
+                            <div class="feature-icon">👨‍🔧</div>
+                            <div class="feature-content">
+                                <h4>Certified Experts</h4>
+                                <p>Licensed and experienced technicians</p>
+                            </div>
+                        </div>
+                        <div class="feature-item enhanced">
+                            <div class="feature-icon">✅</div>
+                            <div class="feature-content">
+                                <h4>Quality Guarantee</h4>
+                                <p>Up to 5-year warranty on all work</p>
+                            </div>
+                        </div>
+                        <div class="feature-item enhanced">
+                            <div class="feature-icon">💰</div>
+                            <div class="feature-content">
+                                <h4>Transparent Pricing</h4>
+                                <p>No hidden charges, upfront quotes</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="booking__form enhanced-form" id="bookingForm">
+                    <div class="form-header">
+                        <h3>Book Your Service</h3>
+                        <p>Fill in your details for instant booking</p>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Full Name *</label>
+                            <input type="text" name="name" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone Number *</label>
+                            <input type="tel" name="phone" class="form-control" placeholder="+91 XXXXX XXXXX" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Service Category *</label>
+                            <select name="service" class="form-control service-select" required>
+                                <option value="">Select Service Category</option>
+                                <optgroup label="🔧 Maintenance Services" class="maintenance-options">
+                                    <option value="electrical">⚡ Electrical Services</option>
+                                    <option value="plumbing">🔧 Plumbing Services</option>
+                                    <option value="civil">🏗️ Civil Works & Construction</option>
+                                </optgroup>
+                                <optgroup label="💻 Digital Services" class="digital-options hidden">
+                                    <option value="web">💻 Website Development</option>
+                                    <option value="social">📱 Social Media Management</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Preferred Date *</label>
+                            <input type="date" name="date" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Property Type</label>
+                        <select name="propertyType" class="form-control">
+                            <option value="">Select Property Type</option>
+                            <option value="residential">🏠 Residential</option>
+                            <option value="commercial">🏢 Commercial</option>
+                            <option value="industrial">🏭 Industrial</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Service Requirements</label>
+                        <textarea name="message" class="form-control" rows="4" placeholder="Describe your requirements in detail..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="emergency" class="checkbox-input">
+                            <span class="checkbox-custom"></span>
+                            This is an emergency service request
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full-width btn--xl">
+                        <span>Book Service Now</span>
+                        <div class="btn-loading"></div>
+                    </button>
+                    
+                    <p class="form-note">
+                        * Emergency services available 24/7 with 2-hour response time
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about__content">
+                <div class="about__text">
+                    <div class="section-badge">🏢 About MaintroNik</div>
+                    <h2 class="section-title">Leading Maintenance & Digital Services Provider</h2>
+                    <p class="about__description">
+                        Established in 2024, MaintroNik has rapidly emerged as a trusted name in professional maintenance and digital services across India. With over 150 successfully completed projects and 200+ satisfied clients, we combine technical expertise with customer-centric approach to deliver exceptional results.
+                    </p>
+                    
+                    <div class="about__highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🎯</div>
+                            <div class="highlight-content">
+                                <h4>Our Mission</h4>
+                                <p>To provide reliable, efficient, and innovative maintenance and digital solutions that exceed customer expectations while building long-term partnerships.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-item">
+                            <div class="highlight-icon">👁️</div>
+                            <div class="highlight-content">
+                                <h4>Our Vision</h4>
+                                <p>To become India's most trusted and preferred partner for comprehensive maintenance and digital transformation services.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-item">
+                            <div class="highlight-icon">⭐</div>
+                            <div class="highlight-content">
+                                <h4>Our Values</h4>
+                                <p>Quality, Integrity, Innovation, Customer satisfaction, Safety, and Continuous improvement in everything we do.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about__certifications">
+                        <h4>Certifications & Achievements</h4>
+                        <div class="cert-grid">
+                            <div class="cert-item">🏆 ISO 9001:2015 Certified</div>
+                            <div class="cert-item">⚡ Licensed Electrical Contractors</div>
+                            <div class="cert-item">🛡️ Safety Compliance Certified</div>
+                            <div class="cert-item">💻 Google Partner Certified</div>
+                            <div class="cert-item">📱 Meta Business Partner</div>
+                            <div class="cert-item">🎯 Customer Choice Award 2024</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about__stats">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">200+</div>
+                            <div class="stat-label">Satisfied Clients</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Emergency Support</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">99.5%</div>
+                            <div class="stat-label">Client Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Subscription Plans -->
+    <section id="subscription" class="subscription">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">💎 Subscription Plans</div>
+                <h2 class="section-title">Choose Your Perfect Maintenance Plan</h2>
+                <p class="section-description">Comprehensive maintenance packages designed to keep your property in perfect condition year-round</p>
+            </div>
+            
+            <div class="subscription__grid">
+                <div class="plan-card">
+                    <div class="plan-card__header">
+                        <div class="plan-icon">🥉</div>
+                        <h3 class="plan-card__name">Basic Care</h3>
+                        <div class="plan-card__price">₹2,999<span>/month</span></div>
+                    </div>
+                    <ul class="plan-card__features">
+                        <li>✅ Monthly maintenance check</li>
+                        <li>✅ Emergency support (9 AM - 6 PM)</li>
+                        <li>✅ Basic repairs included</li>
+                        <li>✅ Phone consultation</li>
+                        <li>✅ Service reports</li>
+                        <li>✅ Priority booking</li>
+                    </ul>
+                    <button class="btn btn--outline plan-card__btn">Choose Basic</button>
+                </div>
+
+                <div class="plan-card plan-card--featured">
+                    <div class="plan-card__badge">🌟 Most Popular</div>
+                    <div class="plan-card__header">
+                        <div class="plan-icon">🥈</div>
+                        <h3 class="plan-card__name">Professional Care</h3>
+                        <div class="plan-card__price">₹4,999<span>/month</span></div>
+                    </div>
+                    <ul class="plan-card__features">
+                        <li>✅ Bi-weekly maintenance visits</li>
+                        <li>✅ 24/7 emergency support</li>
+                        <li>✅ All repairs included</li>
+                        <li>✅ Preventive maintenance</li>
+                        <li>✅ Dedicated technician</li>
+                        <li>✅ Free annual inspection</li>
+                        <li>✅ Digital service reports</li>
+                        <li>✅ Priority scheduling</li>
+                    </ul>
+                    <button class="btn btn--primary plan-card__btn">Choose Professional</button>
+                </div>
+
+                <div class="plan-card">
+                    <div class="plan-card__header">
+                        <div class="plan-icon">🥇</div>
+                        <h3 class="plan-card__name">Enterprise Solution</h3>
+                        <div class="plan-card__price">₹7,999<span>/month</span></div>
+                    </div>
+                    <ul class="plan-card__features">
+                        <li>✅ Weekly maintenance visits</li>
+                        <li>✅ 24/7 emergency support</li>
+                        <li>✅ All services included</li>
+                        <li>✅ Project management</li>
+                        <li>✅ Multiple properties coverage</li>
+                        <li>✅ Custom solutions</li>
+                        <li>✅ Account manager</li>
+                        <li>✅ Performance analytics</li>
+                        <li>✅ Cost optimization consulting</li>
+                    </ul>
+                    <button class="btn btn--outline plan-card__btn">Choose Enterprise</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">🎨 Our Work</div>
+                <h2 class="section-title">Project Portfolio & Success Stories</h2>
+                <p class="section-description">Explore our comprehensive portfolio showcasing diverse projects and satisfied clients across India</p>
+            </div>
+            
+            <div class="portfolio__filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="electrical">⚡ Electrical</button>
+                <button class="filter-btn" data-filter="plumbing">🔧 Plumbing</button>
+                <button class="filter-btn" data-filter="construction">🏗️ Construction</button>
+                <button class="filter-btn" data-filter="digital">💻 Digital</button>
+                <button class="filter-btn" data-filter="maintenance">🔧 Maintenance</button>
+            </div>
+            
+            <div class="portfolio__grid">
+                <div class="portfolio-item" data-category="electrical">
+                    <div class="portfolio-item__image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Smart Home Electrical System">
+                        <div class="portfolio-item__overlay">
+                            <div class="portfolio-item__content">
+                                <h4>Smart Home Electrical System</h4>
+                                <p>Complete smart home automation with energy-efficient LED lighting, automated switches, and safety systems for luxury villa</p>
+                                <div class="project-details">
+                                    <span class="project-duration">📅 15 days</span>
+                                    <span class="project-client">🏠 Luxury Villa Project</span>
+                                </div>
+                                <button class="btn btn--primary btn--sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="plumbing">
+                    <div class="portfolio-item__image">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600" alt="Industrial Plumbing Network">
+                        <div class="portfolio-item__overlay">
+                            <div class="portfolio-item__content">
+                                <h4>Industrial Plumbing Network</h4>
+                                <p>Complex plumbing system design and installation for manufacturing facility with water treatment and recycling systems</p>
+                                <div class="project-details">
+                                    <span class="project-duration">📅 30 days</span>
+                                    <span class="project-client">🏭 Manufacturing Unit</span>
+                                </div>
+                                <button class="btn btn--primary btn--sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="digital">
+                    <div class="portfolio-item__image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="E-commerce Website & Marketing">
+                        <div class="portfolio-item__overlay">
+                            <div class="portfolio-item__content">
+                                <h4>E-commerce Website & Marketing</h4>
+                                <p>Full-stack e-commerce platform development with integrated payment gateway, inventory management, and comprehensive digital marketing campaign</p>
+                                <div class="project-details">
+                                    <span class="project-duration">📅 45 days</span>
+                                    <span class="project-client">👔 Fashion Retailer</span>
+                                </div>
+                                <button class="btn btn--primary btn--sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="construction">
+                    <div class="portfolio-item__image">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600" alt="Commercial Complex Construction">
+                        <div class="portfolio-item__overlay">
+                            <div class="portfolio-item__content">
+                                <h4>Commercial Complex Construction</h4>
+                                <p>Multi-story commercial complex construction with modern architecture, sustainable materials, and advanced MEP systems</p>
+                                <div class="project-details">
+                                    <span class="project-duration">📅 8 months</span>
+                                    <span class="project-client">🏢 Business Center</span>
+                                </div>
+                                <button class="btn btn--primary btn--sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="digital">
+                    <div class="portfolio-item__image">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600" alt="Restaurant Digital Transformation">
+                        <div class="portfolio-item__overlay">
+                            <div class="portfolio-item__content">
+                                <h4>Restaurant Digital Transformation</h4>
+                                <p>Complete digital transformation including website development, online ordering system, social media management, and brand identity</p>
+                                <div class="project-details">
+                                    <span class="project-duration">📅 60 days</span>
+                                    <span class="project-client">🍽️ Fine Dining Restaurant</span>
+                                </div>
+                                <button class="btn btn--primary btn--sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="maintenance">
+                    <div class="portfolio-item__image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600" alt="Office Complex Maintenance Contract">
+                        <div class="portfolio-item__overlay">
+                            <div class="portfolio-item__content">
+                                <h4>Office Complex Maintenance Contract</h4>
+                                <p>Comprehensive maintenance services including electrical, plumbing, HVAC, and civil works for 5-story office building with 24/7 support</p>
+                                <div class="project-details">
+                                    <span class="project-duration">📅 Ongoing</span>
+                                    <span class="project-client">🏢 Corporate Office</span>
+                                </div>
+                                <button class="btn btn--primary btn--sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">💬 Client Reviews</div>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-description">Real feedback from satisfied customers across India</p>
+            </div>
+            
+            <div class="testimonials__grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="testimonial-content">"MaintroNik transformed our restaurant with excellent electrical work and created an amazing website. Their team is professional, punctual, and delivers quality work. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Rajesh Kumar</h4>
+                            <span>Restaurant Owner, Bangalore</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="testimonial-content">"Their digital marketing strategies doubled our online presence within 3 months. The website they built is fast, beautiful, and converts visitors into customers. Great ROI!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <span>IT Company CEO, Mysore</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="testimonial-content">"Reliable maintenance services with excellent response time. Our production downtime reduced by 60% after partnering with MaintroNik. Their emergency support is outstanding!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Vikram Industries</h4>
+                            <span>Manufacturing Unit, Hassan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">❓ FAQ</div>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-description">Get answers to common questions about our services</p>
+            </div>
+            
+            <div class="faq__content">
+                <div class="faq-item">
+                    <button class="faq-question" data-faq="1">
+                        <span>Do you provide emergency services?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" data-answer="1">
+                        <p>Yes, we provide 24/7 emergency services for electrical and plumbing issues. Our response time is within 2 hours for emergency calls across all service areas.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" data-faq="2">
+                        <span>What areas do you serve?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" data-answer="2">
+                        <p>We primarily serve Karnataka region including Mysore, Bangalore, Hassan, and surrounding areas. We also take up projects across South India and are expanding nationwide.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" data-faq="3">
+                        <span>Do you provide warranties on your work?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" data-answer="3">
+                        <p>Yes, we provide service warranties ranging from 1-5 years depending on the type of work. All materials used are covered under manufacturer warranty. Construction projects come with 5-year structural warranty.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" data-faq="4">
+                        <span>Can you handle both small and large projects?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" data-answer="4">
+                        <p>Absolutely! We handle everything from small home repairs to large commercial and industrial projects. Our team scales according to project requirements and we have experience with diverse project sizes.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" data-faq="5">
+                        <span>What makes your digital services different?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" data-answer="5">
+                        <p>Our digital services combine technical expertise with deep understanding of local market dynamics. We focus on ROI-driven solutions that actually grow your business, not just create pretty websites. We guarantee measurable results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Careers Section -->
+    <section id="careers" class="careers">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">🚀 Careers</div>
+                <h2 class="section-title">Join Our Growing Team</h2>
+                <p class="section-description">Exciting career opportunities across India with competitive packages and growth prospects</p>
+            </div>
+            
+            <div class="careers__grid">
+                <div class="job-card">
+                    <div class="job-card__header">
+                        <h3 class="job-card__title">Senior Electrician</h3>
+                        <span class="job-card__type">Full-time</span>
+                    </div>
+                    <div class="job-card__details">
+                        <div class="job-detail">
+                            <span class="job-detail__label">Experience:</span>
+                            <span class="job-detail__value">3-7 years</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Location:</span>
+                            <span class="job-detail__value">Mysore / Bangalore</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Salary:</span>
+                            <span class="job-detail__value">₹25,000 - ₹35,000</span>
+                        </div>
+                    </div>
+                    <p class="job-card__description">Lead electrical installations and repairs for residential and commercial projects. ITI/Diploma required with valid electrical license.</p>
+                    <div class="job-requirements">
+                        <h5>Requirements:</h5>
+                        <ul>
+                            <li>ITI/Diploma in Electrical Engineering</li>
+                            <li>Valid electrical contractor license</li>
+                            <li>Experience in commercial projects</li>
+                            <li>Safety certification preferred</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn--primary job-card__btn">Apply Now</button>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-card__header">
+                        <h3 class="job-card__title">Plumbing Technician</h3>
+                        <span class="job-card__type">Full-time</span>
+                    </div>
+                    <div class="job-card__details">
+                        <div class="job-detail">
+                            <span class="job-detail__label">Experience:</span>
+                            <span class="job-detail__value">2-5 years</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Location:</span>
+                            <span class="job-detail__value">Mysore / Hassan</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Salary:</span>
+                            <span class="job-detail__value">₹20,000 - ₹28,000</span>
+                        </div>
+                    </div>
+                    <p class="job-card__description">Handle plumbing installations, repairs, and maintenance across various property types including residential, commercial, and industrial.</p>
+                    <div class="job-requirements">
+                        <h5>Requirements:</h5>
+                        <ul>
+                            <li>ITI in Plumbing or equivalent</li>
+                            <li>2+ years hands-on experience</li>
+                            <li>Knowledge of modern plumbing systems</li>
+                            <li>Valid plumbing license</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn--primary job-card__btn">Apply Now</button>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-card__header">
+                        <h3 class="job-card__title">Construction Supervisor</h3>
+                        <span class="job-card__type">Full-time</span>
+                    </div>
+                    <div class="job-card__details">
+                        <div class="job-detail">
+                            <span class="job-detail__label">Experience:</span>
+                            <span class="job-detail__value">4-8 years</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Location:</span>
+                            <span class="job-detail__value">Multiple locations</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Salary:</span>
+                            <span class="job-detail__value">₹30,000 - ₹45,000</span>
+                        </div>
+                    </div>
+                    <p class="job-card__description">Supervise construction projects ensuring quality and timeline adherence while managing teams and coordinating with stakeholders.</p>
+                    <div class="job-requirements">
+                        <h5>Requirements:</h5>
+                        <ul>
+                            <li>Civil Engineering degree/diploma</li>
+                            <li>Project management experience</li>
+                            <li>Team leadership skills</li>
+                            <li>Quality control knowledge</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn--primary job-card__btn">Apply Now</button>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-card__header">
+                        <h3 class="job-card__title">Digital Marketing Executive</h3>
+                        <span class="job-card__type">Full-time</span>
+                    </div>
+                    <div class="job-card__details">
+                        <div class="job-detail">
+                            <span class="job-detail__label">Experience:</span>
+                            <span class="job-detail__value">2-4 years</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Location:</span>
+                            <span class="job-detail__value">Mysore (WFH available)</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Salary:</span>
+                            <span class="job-detail__value">₹18,000 - ₹30,000</span>
+                        </div>
+                    </div>
+                    <p class="job-card__description">Manage social media campaigns and digital marketing strategies for growing client base with focus on measurable results.</p>
+                    <div class="job-requirements">
+                        <h5>Requirements:</h5>
+                        <ul>
+                            <li>Marketing degree/certification</li>
+                            <li>Social media expertise</li>
+                            <li>Content creation skills</li>
+                            <li>Analytics knowledge</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn--primary job-card__btn">Apply Now</button>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-card__header">
+                        <h3 class="job-card__title">Web Developer</h3>
+                        <span class="job-card__type">Full-time</span>
+                    </div>
+                    <div class="job-card__details">
+                        <div class="job-detail">
+                            <span class="job-detail__label">Experience:</span>
+                            <span class="job-detail__value">1-3 years</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Location:</span>
+                            <span class="job-detail__value">Remote/Mysore</span>
+                        </div>
+                        <div class="job-detail">
+                            <span class="job-detail__label">Salary:</span>
+                            <span class="job-detail__value">₹25,000 - ₹40,000</span>
+                        </div>
+                    </div>
+                    <p class="job-card__description">Develop modern websites and web applications using latest technologies for diverse clients across various industries.</p>
+                    <div class="job-requirements">
+                        <h5>Requirements:</h5>
+                        <ul>
+                            <li>Computer Science degree</li>
+                            <li>HTML/CSS/JavaScript proficiency</li>
+                            <li>React/Node.js experience</li>
+                            <li>Portfolio of projects</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn--primary job-card__btn">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">📞 Contact Us</div>
+                <h2 class="section-title">Get In Touch Today</h2>
+                <p class="section-description">Ready to start your project? Contact our expert team for consultation and quotes</p>
+            </div>
+            
+            <div class="contact__content">
+                <div class="contact__info">
+                    <div class="contact-item enhanced">
+                        <div class="contact-item__icon">📍</div>
+                        <div class="contact-item__content">
+                            <h4>Head Office</h4>
+                            <p>#129 "Shabari", third floor, KHB Colony, Hootagally, Mysore-570018, Karnataka, India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item enhanced">
+                        <div class="contact-item__icon">📞</div>
+                        <div class="contact-item__content">
+                            <h4>Phone & WhatsApp</h4>
+                            <p>+91 9036341109</p>
+                            <span class="availability">Available 24/7 for emergencies</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item enhanced">
+                        <div class="contact-item__icon">✉️</div>
+                        <div class="contact-item__content">
+                            <h4>Email</h4>
+                            <p>nikhil.alanghat@gmail.com</p>
+                            <span class="response-time">Response within 2 hours</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item enhanced">
+                        <div class="contact-item__icon">🕒</div>
+                        <div class="contact-item__content">
+                            <h4>Business Hours</h4>
+                            <p>Mon - Sat: 8:00 AM - 8:00 PM</p>
+                            <p>Sunday: Emergency services only</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact__form enhanced-form" id="contactForm">
+                    <div class="form-header">
+                        <h3>Send us a Message</h3>
+                        <p>Get a response within 2 hours</p>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Full Name *</label>
+                            <input type="text" name="name" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email Address *</label>
+                            <input type="email" name="email" class="form-control" placeholder="your@email.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" name="phone" class="form-control" placeholder="+91 XXXXX XXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Service Interest</label>
+                            <select name="service" class="form-control">
+                                <option value="">Select Service</option>
+                                <option value="electrical">⚡ Electrical Services</option>
+                                <option value="plumbing">🔧 Plumbing Services</option>
+                                <option value="construction">🏗️ Construction</option>
+                                <option value="web">💻 Website Development</option>
+                                <option value="social">📱 Social Media</option>
+                                <option value="other">🤝 General Inquiry</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Subject *</label>
+                        <input type="text" name="subject" class="form-control" placeholder="Brief subject of your inquiry" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Message *</label>
+                        <textarea name="message" class="form-control" rows="5" placeholder="Tell us about your project requirements, timeline, and any specific needs..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full-width btn--xl">
+                        <span>Send Message</span>
+                        <div class="btn-loading"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <h3>MaintroNik</h3>
+                    <p class="footer__tagline">The maintenance concepts</p>
+                    <p class="footer__description">Professional maintenance and digital services provider across India, committed to excellence and customer satisfaction.</p>
+                    <div class="footer__stats">
+                        <div class="footer-stat">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="footer-stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Clients</span>
+                        </div>
+                        <div class="footer-stat">
+                            <span class="stat-number">99.5%</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer__links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#booking">Book Service</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__services">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li>⚡ Electrical Services</li>
+                        <li>🔧 Plumbing Services</li>
+                        <li>🏗️ Construction Works</li>
+                        <li>💻 Website Development</li>
+                        <li>📱 Social Media Management</li>
+                        <li>🔧 Maintenance Contracts</li>
+                    </ul>
+                </div>
+                
+                <div class="footer__contact">
+                    <h4>Contact Information</h4>
+                    <div class="footer-contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>+91 9036341109</strong>
+                            <small>24/7 Emergency Support</small>
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <strong>nikhil.alanghat@gmail.com</strong>
+                            <small>Quick Response Guaranteed</small>
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>Mysore, Karnataka</strong>
+                            <small>Serving Across India</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <div class="footer__copyright">
+                    <p>&copy; 2025 MaintroNik. All rights reserved.</p>
+                </div>
+                <div class="footer__certifications">
+                    <span class="cert-badge">🏆 ISO Certified</span>
+                    <span class="cert-badge">⚡ Licensed</span>
+                    <span class="cert-badge">🛡️ Insured</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enhanced Live Chat Button -->
+    <button class="chat-button enhanced-chat" id="chatButton">
+        <div class="chat-icon">💬</div>
+        <div class="chat-pulse"></div>
+        <div class="chat-notification">
+            <span>Need Help?</span>
+        </div>
+    </button>
+
+    <!-- Job Application Modal -->
+    <div class="modal hidden" id="jobModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <div class="modal__header">
+                <h3 class="modal__title">Apply for Position</h3>
+                <p>Join our growing team of professionals</p>
+            </div>
+            <form class="modal__form" id="jobApplicationForm">
+                <div class="form-group">
+                    <label class="form-label">Full Name *</label>
+                    <input type="text" name="fullName" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Email *</label>
+                        <input type="email" name="email" class="form-control" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone *</label>
+                        <input type="tel" name="phone" class="form-control" placeholder="+91 XXXXX XXXXX" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Position Applied For</label>
+                    <input type="text" name="position" class="form-control" readonly>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Years of Experience</label>
+                    <select name="experience" class="form-control">
+                        <option value="">Select Experience</option>
+                        <option value="0-1">0-1 years</option>
+                        <option value="1-3">1-3 years</option>
+                        <option value="3-5">3-5 years</option>
+                        <option value="5-10">5-10 years</option>
+                        <option value="10+">10+ years</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Tell us about your experience</label>
+                    <textarea name="experienceDetails" class="form-control" rows="4" placeholder="Describe your relevant experience, skills, and why you're interested in this position..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn--primary btn--full-width">
+                    <span>Submit Application</span>
+                    <div class="btn-loading"></div>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
